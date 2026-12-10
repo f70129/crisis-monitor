@@ -1,20 +1,20 @@
 {
  "deltas": {
-  "hyoas": 0.92,
-  "y10y3m": -0.31
+  "hyoas": 0.84,
+  "y10y3m": -0.35
  },
  "layers": {
   "credit": 25,
   "liquidity": 20,
   "structure": 38,
-  "taiwan": 33
+  "taiwan": 42
  },
- "score": 29,
+ "score": 32,
  "states": {
   "bizsig": "safe",
   "cshiller": "warn",
   "exports": "safe",
-  "fininet": "warn",
+  "fininet": "danger",
   "hygspy": "safe",
   "hyoas": "warn",
   "igoas": "safe",
@@ -35,21 +35,21 @@
   "bizsig": 40,
   "cshiller": 2.57,
   "exports": 61.9,
-  "fininet": -427.6,
-  "hygspy": 2.08,
-  "hyoas": 3.63,
-  "igoas": 0.96,
-  "margin": -6.72,
+  "fininet": -782.3,
+  "hygspy": 2.78,
+  "hyoas": 3.6,
+  "igoas": 0.95,
+  "margin": -6.38,
   "nahb": -8.53,
   "sahm": -0.03,
   "sloos": 1.7,
   "sofrproxy": -35.0,
-  "twd": 0.02,
-  "txfoi": -97085,
+  "twd": 0.52,
+  "txfoi": -97463,
   "usdidx": 2.63,
-  "vix": 23.26,
-  "xlfdd": -4.78,
-  "y10y2y": 0.18,
-  "y10y3m": 0.64
+  "vix": 21.83,
+  "xlfdd": -5.07,
+  "y10y2y": 0.14,
+  "y10y3m": 0.54
  }
 }
