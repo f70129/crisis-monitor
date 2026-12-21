@@ -4340,5 +4340,60 @@
    "y10y2y": 0.18,
    "y10y3m": 0.59
   }
+ },
+ "2026-12-22": {
+  "deltas": {
+   "hyoas": 0.72,
+   "y10y3m": -0.24
+  },
+  "layers": {
+   "credit": 25,
+   "liquidity": 20,
+   "structure": 50,
+   "taiwan": 17
+  },
+  "score": 26,
+  "states": {
+   "bizsig": "safe",
+   "cshiller": "warn",
+   "exports": "safe",
+   "fininet": "safe",
+   "hygspy": "danger",
+   "hyoas": "warn",
+   "igoas": "safe",
+   "margin": "safe",
+   "nahb": "danger",
+   "sahm": "safe",
+   "sloos": "warn",
+   "sofrproxy": "safe",
+   "twd": "safe",
+   "txfoi": "danger",
+   "usdidx": "safe",
+   "vix": "safe",
+   "xlfdd": "safe",
+   "y10y2y": "warn",
+   "y10y3m": "safe"
+  },
+  "values": {
+   "bizsig": 40,
+   "cshiller": 2.57,
+   "exports": 61.9,
+   "fininet": 527.9,
+   "hygspy": -5.54,
+   "hyoas": 3.65,
+   "igoas": 0.97,
+   "margin": -0.77,
+   "nahb": -15.77,
+   "sahm": -0.03,
+   "sloos": 1.7,
+   "sofrproxy": -12.0,
+   "twd": 0.18,
+   "txfoi": -107488,
+   "usdidx": 1.91,
+   "vix": 17.39,
+   "xlfdd": -7.18,
+   "y10y2y": 0.17,
+   "y10y3m": 0.56
+  }
  }
 }

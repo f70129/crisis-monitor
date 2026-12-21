@@ -1,7 +1,7 @@
 {
  "deltas": {
-  "hyoas": 0.91,
-  "y10y3m": -0.2
+  "hyoas": 0.72,
+  "y10y3m": -0.24
  },
  "layers": {
   "credit": 25,
@@ -15,7 +15,7 @@
   "cshiller": "warn",
   "exports": "safe",
   "fininet": "safe",
-  "hygspy": "warn",
+  "hygspy": "danger",
   "hyoas": "warn",
   "igoas": "safe",
   "margin": "safe",
@@ -26,7 +26,7 @@
   "twd": "safe",
   "txfoi": "danger",
   "usdidx": "safe",
-  "vix": "warn",
+  "vix": "safe",
   "xlfdd": "safe",
   "y10y2y": "warn",
   "y10y3m": "safe"
@@ -35,21 +35,21 @@
   "bizsig": 40,
   "cshiller": 2.57,
   "exports": 61.9,
-  "fininet": 271.3,
-  "hygspy": -1.56,
-  "hyoas": 3.71,
-  "igoas": 0.99,
-  "margin": 0.89,
+  "fininet": 527.9,
+  "hygspy": -5.54,
+  "hyoas": 3.65,
+  "igoas": 0.97,
+  "margin": -0.77,
   "nahb": -15.77,
   "sahm": -0.03,
   "sloos": 1.7,
-  "sofrproxy": -10.0,
-  "twd": 0.17,
-  "txfoi": -104631,
-  "usdidx": 2.14,
-  "vix": 20.38,
-  "xlfdd": -7.13,
-  "y10y2y": 0.18,
-  "y10y3m": 0.59
+  "sofrproxy": -12.0,
+  "twd": 0.18,
+  "txfoi": -107488,
+  "usdidx": 1.91,
+  "vix": 17.39,
+  "xlfdd": -7.18,
+  "y10y2y": 0.17,
+  "y10y3m": 0.56
  }
 }
