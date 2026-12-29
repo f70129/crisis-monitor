@@ -1,6 +1,6 @@
 {
  "deltas": {
-  "hyoas": 0.29,
+  "hyoas": 0.42,
   "y10y3m": -0.47
  },
  "layers": {
@@ -33,22 +33,22 @@
  },
  "values": {
   "bizsig": 39,
-  "cshiller": 2.57,
+  "cshiller": 2.45,
   "exports": 61.9,
-  "fininet": 721.9,
-  "hygspy": -1.09,
-  "hyoas": 3.53,
+  "fininet": 440.8,
+  "hygspy": -0.16,
+  "hyoas": 3.52,
   "igoas": 0.96,
-  "margin": -2.08,
+  "margin": -2.46,
   "nahb": -14.14,
   "sahm": -0.03,
   "sloos": 1.7,
   "sofrproxy": -12.0,
-  "twd": 0.43,
-  "txfoi": -98632,
+  "twd": 0.01,
+  "txfoi": -101994,
   "usdidx": 1.02,
-  "vix": 14.82,
-  "xlfdd": -5.07,
+  "vix": 15.43,
+  "xlfdd": -5.08,
   "y10y2y": 0.19,
   "y10y3m": 0.54
  }
