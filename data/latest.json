@@ -1,7 +1,7 @@
 {
  "deltas": {
-  "hyoas": 0.42,
-  "y10y3m": -0.47
+  "hyoas": 0.39,
+  "y10y3m": -0.49
  },
  "layers": {
   "credit": 25,
@@ -35,21 +35,21 @@
   "bizsig": 39,
   "cshiller": 2.45,
   "exports": 61.9,
-  "fininet": 440.8,
-  "hygspy": -0.16,
-  "hyoas": 3.52,
+  "fininet": 434.5,
+  "hygspy": 1.36,
+  "hyoas": 3.51,
   "igoas": 0.96,
-  "margin": -2.46,
+  "margin": -1.99,
   "nahb": -14.14,
   "sahm": -0.03,
   "sloos": 1.7,
-  "sofrproxy": -12.0,
-  "twd": 0.01,
-  "txfoi": -101994,
+  "sofrproxy": -14.0,
+  "twd": 0.53,
+  "txfoi": -104552,
   "usdidx": 1.02,
-  "vix": 15.43,
-  "xlfdd": -5.08,
-  "y10y2y": 0.19,
-  "y10y3m": 0.54
+  "vix": 15.55,
+  "xlfdd": -5.94,
+  "y10y2y": 0.22,
+  "y10y3m": 0.6
  }
 }
